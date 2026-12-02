@@ -15,7 +15,7 @@ nrch-splits-repo/
 │   ├── nuswide_splits.json        # NUS-WIDE,      195,834 total / 2,100 query / 193,734 database / 10,500 train
 │   └── splits_manifest.json       # counts, id_source, per-list SHA-256, seeds, RNG, numpy version
 ├── nrch_a_split_indices.py        # generator / self-verification script (Scheme A + splits)
-└── split_indices.zip              # packaged archive (same files, for MDPI Supplementary Materials)
+
 ```
 
 ## Reproduction protocol
