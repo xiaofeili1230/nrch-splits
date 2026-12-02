@@ -1,0 +1,62 @@
+{
+  "title": "NRCH Exact Dataset Split Indices (MS COCO, MIRFlickr-25K, NUS-WIDE)",
+  "generated_utc": "2026-12-02T14:21:15.492625+00:00",
+  "split_seed": 42,
+  "evaluation_run_seeds": [
+    42,
+    123,
+    2024
+  ],
+  "rng_algorithm": "numpy.random.RandomState (MT19937)",
+  "numpy_version": "1.26.4",
+  "datasets": {
+    "coco": {
+      "file": "coco_splits.json",
+      "display_name": "MS COCO",
+      "id_source": "external_canonical_sample_ids",
+      "counts": {
+        "total": 123287,
+        "query": 5000,
+        "database": 118287,
+        "train": 10000
+      },
+      "sha256": {
+        "query_ids": "a6221dbdac0b5ed44d34e41e7642c18cb0600349bcd07b58f2dfb328e1f40152",
+        "database_ids": "8137cec49dd4f795ebd06ea1f618d309374b22875fdaa7858a9215608c2c836c",
+        "train_ids": "ec31c82fd506abbd2c256a34045c4d07f50f3c9eddda3d34ada8040ef9f3f132"
+      }
+    },
+    "mirflickr25k": {
+      "file": "mirflickr25k_splits.json",
+      "display_name": "MIRFlickr-25K",
+      "id_source": "external_canonical_sample_ids",
+      "counts": {
+        "total": 20015,
+        "query": 2000,
+        "database": 18015,
+        "train": 10000
+      },
+      "sha256": {
+        "query_ids": "18bba2e30d43f9cd0e2dc571e58c04362d80813083f31d62f4dd73f31f550ac1",
+        "database_ids": "cc98a06bbaccba24b497779418cf9c3670e9fadcd5bb9e181d481ba2a8a64be4",
+        "train_ids": "7bea56844caa7abcf61ae2ee7abce368d0465c43149db7ee09598d830e65fdb7"
+      }
+    },
+    "nuswide": {
+      "file": "nuswide_splits.json",
+      "display_name": "NUS-WIDE",
+      "id_source": "external_canonical_sample_ids",
+      "counts": {
+        "total": 195834,
+        "query": 2100,
+        "database": 193734,
+        "train": 10500
+      },
+      "sha256": {
+        "query_ids": "d9798ce7f6c725364ece1df5f9cdef888957b5d2b7e662aae75b7a8ab87d5b63",
+        "database_ids": "36d8ae909717c1a25676aac861a67b46404ac28c7af2963654d3d6fe30a52c5c",
+        "train_ids": "d9003ffb1a20bede65bb32bbc59517ca3bb11033c20afa9ad4a2a2e105036d4e"
+      }
+    }
+  }
+}
